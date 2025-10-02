@@ -1,0 +1,5 @@
+- [ ] Update SupplierDashboard.tsx to use dynamic currency symbol from store settings instead of hardcoded "$"
+- [ ] Import getStoreInfo utility
+- [ ] Add currency state and fetch it on component mount
+- [ ] Replace hardcoded "$" in total payable display and balance columns with dynamic currency symbol
+- [ ] Test the changes to ensure KSH is displayed correctly
