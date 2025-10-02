@@ -10,7 +10,24 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+dist-electron
 *.local
+
+# Build outputs
+build/
+out/
+
+# Electron build artifacts
+*.exe
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+*.zip
+*.tar.gz
+*.blockmap
+*.yml
+app.asar
 
 # Editor directories and files
 .vscode/*
@@ -23,3 +40,8 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+# Database files (if not needed in repo)
+*.db
+*.sqlite
+*.sqlite3
